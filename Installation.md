@@ -34,3 +34,5 @@ Before you can start the web-app, you need to load the project's dependencies:
 When the installation of dependencies was successful you can start a local web server:
 
 `npm start`
+
+In the terminal output the address to the web app is exposed - most commonly http://localhost:4200.
