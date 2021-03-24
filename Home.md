@@ -8,7 +8,7 @@ This wiki is made to help you starting as easy as possible. You can find all you
 You are excited about SonarQuest and its gamification approach? You want to be part of the project? Welcome! You can always be!
 Whether you are a developer, a designer, gaming specialist or a idea generator - we are looking forward to see how you want to make SonarQuest better.
 
-For best results and a good code quality in SonarQuest it is important that all contributer comply to the contribution guide. Please make sure you followed the steps before opening a pull request. Thanks!
+For best results and a good code quality in SonarQuest it is important that all contributer comply to the contribution guide. You can find the guide by following this [link](https://github.com/viadee/sonarQuest/blob/master/CONTRIBUTING.md). Please make sure you followed the steps before opening a pull request. Thanks!
 
 ### Legendary coding nights
 From time to time (before Corona) we celebrate a SonarQuest coding night, which is hosted by the viadee Unternehmensberatung AG in Münster, Cologne or Dortmund, Germany. All contributers are invited to program, design and conceive new ideas together. There is a lot of pizza and beer to enjoy 😃 
