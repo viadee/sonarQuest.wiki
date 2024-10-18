@@ -1,6 +1,6 @@
 # Welcome to the SonarQuest wiki
 
-We are glad that you are here! We are completely convinced that work isn't meant to be boring. But what to do when it comes to technical dept, code smells, SonarQube issues? The answer is: Make it fun - Make it to a game! This is what SonarQuest does. Picking up the issues from SonarQube an converting them to quests ans adventures. SonarQuest comes with a leveling system, artifacts, avatars and a marketplace to build a playable environment for all the upcoming quests.
+We are glad that you are here! We are completely convinced that work isn't meant to be boring. But what to do when it comes to technical debt, code smells, SonarQube issues? The answer is: Make it fun - Make it to a game! This is what SonarQuest does. Picking up the issues from SonarQube an converting them to quests ans adventures. SonarQuest comes with a leveling system, artifacts, avatars and a marketplace to build a playable environment for all the upcoming quests.
 
 This wiki is made to help you starting as easy as possible. You can find all you need to know for playing joyful adventures with SonarQuest.
 
